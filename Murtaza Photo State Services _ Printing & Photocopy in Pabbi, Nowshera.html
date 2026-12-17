@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Murtaza Photo State Services | Printing & Photocopy in Pabbi, Nowshera</title>
+<meta name="claude:search" content="Business website for Murtaza Photo State Services, a printing and photocopy shop in Pabbi, Nowshera. Visitors watch an animated printer print the shop name, browse services and an illustrated gallery, and send an enquiry on WhatsApp.">
+<meta name="description" content="Printing, photocopy, scanning and digital services in Pabbi, Nowshera. Call or WhatsApp 03330204774.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#102A43;--blue:#1769AA;--cyan:#28B8D5;--yellow:#FFD23F;--bg:#fff;--soft:#F3F6FA;--ink:#102A43;--mute:#52667a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1b2c;--soft:#112539;--ink:#eaf2fa;--mute:#a9bbcd;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0b1b2c;--soft:#112539;--ink:#eaf2fa;--mute:#a9bbcd;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{font:16px/1.65 Archivo,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
+h1,h2,h3,.logo{font-stretch:118%;line-height:1.15}
+h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:.6em}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,100% - 2.4rem);margin:auto}
+section{padding:5rem 0}.soft{background:var(--soft)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#102A43ee;color:#fff;backdrop-filter:blur(10px)}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#102A43;z-index:10}
+nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:1.1rem}.logo small{display:block;font-size:.65rem;color:var(--cyan);font-weight:500}
+#menu{display:flex;gap:1.3rem;font-size:.9rem}#menu a{padding:.4rem 0;border-bottom:2px solid transparent;transition:.3s}#menu a.on,#menu a:hover{border-color:var(--yellow)}
+#burger{display:none;background:none;border:1px solid #fff6;color:#fff;border-radius:8px;padding:.4rem .8rem;font:inherit}
+.hero{background:radial-gradient(circle at 80% 30%,#1769AA,#102A43 65%);color:#fff;position:relative;overflow:hidden;padding:3.5rem 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;align-items:center;position:relative}
+h1{font-size:clamp(2.1rem,5vw,3.7rem);font-weight:850}.hero p{margin:1.2rem 0;max-width:46ch;color:#d5e6f5}
+.btn{display:inline-block;border:2px solid var(--yellow);background:var(--yellow);color:#102A43;font:700 .95rem Archivo,sans-serif;padding:.75rem 1.3rem;border-radius:40px;cursor:pointer;margin:0 .4rem .6rem 0;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px #0004}.ghost{background:none;color:inherit;border-color:currentColor}
+.stage{height:470px;position:relative;width:min(400px,100%);margin:auto}
+.tray{position:absolute;left:14%;right:14%;top:10px;height:90px;background:linear-gradient(#fff,#dbe5ef);border-radius:6px 6px 0 0;transform:perspective(300px) rotateX(18deg)}
+.printer{position:absolute;top:70px;left:0;right:0;height:130px;border-radius:24px 24px 12px 12px;background:linear-gradient(#f7fafc,#c3d0dd 60%,#8fa2b6);box-shadow:0 30px 50px #0007;z-index:2}
+.printer:before{content:"";position:absolute;left:9%;right:9%;bottom:14px;height:16px;border-radius:9px;background:#08131f;box-shadow:inset 0 4px 6px #000}
+.screen{position:absolute;top:22px;right:24px;width:90px;height:38px;border-radius:7px;background:#102A43;color:var(--cyan);font-size:.7rem;display:grid;place-items:center}
+.led{position:absolute;top:34px;left:28px;width:12px;height:12px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);animation:blink .7s 8 alternate}
+.out{position:absolute;top:180px;left:12%;right:12%;height:290px;overflow:hidden;z-index:3;perspective:700px;clip-path:inset(0 -30px -30px)}
+.paper{height:265px;background:linear-gradient(#dfe7ef,#fff 14%);color:#102A43;text-align:center;padding:42px 12px;transform-origin:top;box-shadow:0 18px 30px #0006;animation:feed 4.5s .6s cubic-bezier(.45,.05,.35,1) both}
+.paper b{display:block;font-size:clamp(1.7rem,7vw,2.5rem);font-stretch:118%;font-weight:900;line-height:1}.paper span{display:block;font-weight:700;font-size:.8rem;color:#1769AA;margin-top:8px}
+.print{animation:ink 2.6s 2.4s steps(30) both}
+.cmyk{display:flex;justify-content:center;gap:6px;margin-top:28px}.cmyk i{width:22px;height:8px;background:#28B8D5}.cmyk i:nth-child(2){background:#d6338a}.cmyk i:nth-child(3){background:#FFD23F}.cmyk i:nth-child(4){background:#102A43}
+.paper:before,.paper:after{content:"+";position:absolute;bottom:6px;left:10px;color:#789}.paper:after{left:auto;right:10px}
+.float{position:absolute;width:34px;height:44px;background:#ffffff22;border:1px solid #fff4;border-radius:4px;animation:drift 8s ease-in-out infinite alternate}
+.float.dot{width:9px;height:9px;border-radius:50%;border:0;background:var(--cyan)}
+@keyframes feed{from{transform:translateY(-100%)}to{transform:translateY(0) rotateX(7deg)}}
+@keyframes ink{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+@keyframes blink{to{opacity:.2}}
+@keyframes drift{to{transform:translateY(-45px) rotate(25deg)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.card{background:var(--bg);border:1px solid #28b8d544;border-radius:6px 28px 6px 6px;padding:1.5rem;box-shadow:0 8px 24px #102a4314;transition:transform .3s,border-color .3s}
+.soft .card:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.card em{font-style:normal;font-size:2rem;display:inline-block;transition:.3s}.card:hover em{transform:rotate(-10deg) scale(1.15)}.card p{color:var(--mute);font-size:.92rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.why{display:flex;flex-wrap:wrap;gap:1rem;list-style:none}.why li{flex:1 1 180px;border-top:4px solid var(--cyan);padding-top:1rem;font-weight:700}.why i{display:block;font-style:normal;font-size:2rem;animation:drift2 3s ease-in-out infinite alternate}
+@keyframes drift2{to{transform:translateY(-7px)}}
+.gal button{border:0;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#1769AA,#102A43);color:#fff;font:600 .95rem Archivo,sans-serif;cursor:pointer;padding:0 0 1rem}
+.gal svg{width:100%;height:170px;fill:none;stroke:#fff;stroke-width:3;stroke-linejoin:round;transition:transform .4s}.gal button:hover svg{transform:scale(1.12)}
+dialog{margin:auto;width:min(640px,92vw);border:0;border-radius:20px;background:#102A43;color:#fff;text-align:center;padding:1.5rem}dialog::backdrop{background:#000c}dialog svg{width:100%;fill:none;stroke:#fff;stroke-width:2}
+input,textarea{width:100%;font:inherit;padding:.8rem;margin:.3rem 0 .9rem;border-radius:10px;border:1px solid #8aa0b6;background:var(--bg);color:var(--ink)}
+footer{background:#102A43;color:#d5e6f5;padding:3rem 0 2rem;font-size:.92rem}footer .grid a{display:block}
+.js .rv{opacity:0;transform:translateY(24px);transition:.6s}.js .rv.in{opacity:1;transform:none}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+@media(max-width:800px){.hero .wrap,.two{grid-template-columns:1fr}#burger{display:block}#menu{display:none;width:100%;flex-direction:column;padding-bottom:1rem}#menu.open{display:flex}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#home">MURTAZA<small>Photo State Services</small></a>
+<button id="burger" aria-expanded="false">Menu</button>
+<div id="menu"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#why">Why Choose Us</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<section class="hero" id="home">
+<div id="fx" aria-hidden="true"></div>
+<div class="wrap">
+<div><h1>Your Trusted Printing & Photostat Partner</h1>
+<p>Quality Printing, Professional Photostat, Scanning and Digital Services — All Under One Roof.</p>
+<a class="btn" href="#services">Explore Our Services</a><a class="btn ghost wa" target="_blank" rel="noopener">Contact Us on WhatsApp</a></div>
+<div>
+<div class="stage" id="stage"><div class="tray"></div><div class="printer"><i class="led"></i><div class="screen">Printing</div></div>
+<div class="out"><div class="paper"><div class="print"><b>MURTAZA</b><span>PHOTO STATE SERVICES</span><div class="cmyk"><i></i><i></i><i></i><i></i></div><span>Pabbi, Nowshera</span></div></div></div></div>
+<div style="text-align:center"><button class="btn ghost" id="again">Print again</button></div></div>
+</div></section>
+
+<section id="about"><div class="wrap two rv">
+<h2>About Murtaza Photo State Services</h2>
+<div><p>We are a friendly photostat and printing shop in Pabbi, Nowshera. Students, families, job applicants and local businesses can bring their everyday paperwork to one convenient place.</p><br><p>We care about clear copies, clean prints and careful handling of your documents. Tell us what you need, and we will do our best to get it right.</p></div>
+</div></section>
+
+<section class="soft" id="services"><div class="wrap"><h2>Our services</h2>
+<div class="grid" id="list"></div><p style="margin-top:1.5rem">Need something else? <a class="wa" target="_blank" rel="noopener"><u>Ask us on WhatsApp.</u></a></p></div></section>
+
+<section id="gallery"><div class="wrap"><h2>Gallery</h2><p style="margin-bottom:1.5rem;color:var(--mute)">These are illustrations of printing and stationery work, not photos of our shop.</p><div class="grid gal" id="gal"></div></div></section>
+
+<section class="soft" id="why"><div class="wrap"><h2>Why choose us</h2>
+<ul class="why rv"><li><i>✨</i>Quality Service</li><li><i>🎯</i>Professional Results</li><li><i>🤝</i>Customer Satisfaction</li><li><i>📍</i>Convenient Location</li><li><i>🗂️</i>Multiple Services Under One Roof</li></ul></div></section>
+
+<section id="contact"><div class="wrap two">
+<div><h2>Contact us</h2><p><strong>Murtaza Photo State Services</strong><br>Pabbi, Nowshera, Khyber Pakhtunkhwa, Pakistan</p><p style="margin:1rem 0">WhatsApp and phone: 0333 0204774</p>
+<a class="btn" href="tel:+923330204774">Call now</a><a class="btn ghost wa" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<form id="form"><label>Name<input id="n" required></label><label>Phone number<input id="p" type="tel" required></label><label>Message<textarea id="m" rows="4" required></textarea></label><button class="btn">Send on WhatsApp</button><p id="note" role="status"></p></form>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="grid">
+<div><p class="logo">MURTAZA<small>Photo State Services</small></p><p>Printing, photostat, scanning and digital services in Pabbi, Pakistan.</p></div>
+<div><a href="#home">Home</a><a href="#about">About Us</a><a href="#gallery">Gallery</a><a href="#why">Why Choose Us</a><a href="#contact">Contact</a></div>
+<div id="flinks"></div>
+<div><a class="wa" target="_blank" rel="noopener">WhatsApp: 0333 0204774</a><p>Pabbi, Pakistan</p></div>
+</div><p style="margin-top:2rem">© <span id="yr"></span> Murtaza Photo State Services</p></div></footer>
+<dialog id="box"><div id="big"></div><h3 id="cap"></h3><p>Illustration</p><button class="btn" id="close">Close</button></dialog>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// OWNER: change false to true for each service you offer.
+const services=[
+[true,'📄','Black & White Photocopy','Clear copies of notes, forms and ID documents.'],
+[false,'🌈','Colour Photocopy','Copies that keep the original colours.'],
+[true,'🖨️','Document Printing','Assignments, applications, CVs and letters.'],
+[true,'🔍','Document Scanning','Paper turned into digital files.'],
+[true,'💻','Digital Services','Ask us about help with your digital documents.'],
+[false,'🖼️','Photo Printing','Prints of your favourite pictures.'],
+[false,'🪪','Passport Size Photos','Photos for forms and applications.'],
+[false,'🛡️','Lamination','Protection for important papers.'],
+[false,'⌨️','Typing & Composing','Neatly typed documents.'],
+[false,'📝','Online Form Assistance','Help filling in online applications.'],
+[false,'📓','Stationery & Notebooks','Supplies for school and office.'],
+[false,'📚','Document Binding','Reports and projects bound together.']];
+const on=services.filter(s=>s[0]);
+$('#list').innerHTML=on.map((s,i)=>`<article class="card rv" style="transition-delay:${i*90}ms"><em>${s[1]}</em><h3>${s[2]}</h3><p>${s[3]}</p></article>`).join('');
+$('#flinks').innerHTML=on.map(s=>`<a href="#services">${s[2]}</a>`).join('');
+const art={
+'Modern printing machines':'M50 70V30h100v40M30 70h140v55H30zM60 105h80v45H60zM145 88h10',
+'Photostat machines':'M35 45h130v18H35zM45 63h110v92H45zM60 85h80M60 110h80M60 132h80M155 90h25v10h-25',
+'Colour printing':'M75 45a32 32 0 1 0 .1 0M125 45a32 32 0 1 0 .1 0M100 85a32 32 0 1 0 .1 0',
+'Document printing':'M60 20h60l25 25v115H60zM120 20v25h25M75 70h55M75 92h55M75 114h55M75 136h30',
+'Stationery and notebooks':'M45 30h80v125H45zM60 30v125M145 40l15 0v90l-7.500 22l-7.500-22z',
+'Passport-size photography':'M55 25h90v130H55zM100 55a22 22 0 1 0 .1 0M70 145c0-55 60-55 60 0'};
+const svg=d=>`<svg viewBox="0 0 200 175" aria-hidden="true"><path d="${d}"/></svg>`;
+for(const [name,d] of Object.entries(art)){const b=document.createElement('button');b.className='rv';b.innerHTML=svg(d)+name;b.onclick=()=>{$('#big').innerHTML=svg(d);$('#cap').textContent=name;$('#box').showModal()};$('#gal').append(b)}
+$('#close').onclick=()=>$('#box').close();
+$('#box').onclick=e=>{if(e.target.id==='box')e.target.close()};
+const wa='https://wa.me/923330204774?text=';
+$$('.wa').forEach(a=>a.href=wa+encodeURIComponent('Assalam-o-Alaikum, I need help with printing or photocopy.'));
+$('#form').onsubmit=e=>{e.preventDefault();const u=wa+encodeURIComponent(`Name: ${$('#n').value}\nPhone: ${$('#p').value}\n${$('#m').value}`);window.open(u,'_blank','noopener');$('#note').innerHTML=`Press send in WhatsApp to finish. <a href="${u}" target="_blank" rel="noopener"><u>Open WhatsApp</u></a>`};
+$('#burger').onclick=e=>e.target.setAttribute('aria-expanded',$('#menu').classList.toggle('open'));
+$('#menu').onclick=()=>{$('#menu').classList.remove('open');$('#burger').setAttribute('aria-expanded',false)};
+$('#again').onclick=()=>{const s=$('#stage');s.replaceWith(s.cloneNode(true))};
+$('#fx').innerHTML=Array.from({length:18},(_,i)=>`<i class="float${i%3?' dot':''}" style="left:${i*53%97}%;top:${i*37%90}%;animation-delay:-${i}s"></i>`).join('');
+$('#yr').textContent=new Date().getFullYear();
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}));
+$$('.rv').forEach(el=>io.observe(el));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('#menu a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
+$$('main section').forEach(s=>spy.observe(s));
+addEventListener('scroll',()=>{if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('#fx').style.transform=`translateY(${scrollY*.2}px)`},{passive:true});
+</script>
+</body>
+</html>
